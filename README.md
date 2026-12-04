@@ -1,5 +1,5 @@
-# voicebridge-research
-VOICEBRIDGE
+# VOICEBRIDGE-RESEARCH 
+
 Inclusive speech AI research for underrepresented languages across Africa and the Pacific.
 
 VOICEBRIDGE is an independent research initiative investigating the challenges of automatic speech recognition for linguistically underrepresented communities across Africa and the Pacific.
